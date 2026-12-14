@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 Partner activation đang 36% (5/14 nhà xe bật bot), màu XÁM vì mới một chu kỳ giới thiệu nên chưa commit mốc.
+- Luật chạy đầu tiên: Luật 1 — chi phí AI 380đ/phút vượt ngưỡng 360đ (O3 đỏ) suốt tháng đầu, kéo lãi gộp sau chia xuống 36,7% dưới mục tiêu 40%.
+- Tôi sẽ KHÔNG: Không ký thêm nhà xe mới để tăng tổng phút nhằm pha loãng chi phí AI đang vượt trần (vế KHÔNG THÌ của Luật 1).
