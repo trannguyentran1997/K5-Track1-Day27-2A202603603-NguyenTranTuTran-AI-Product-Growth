@@ -98,7 +98,7 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 - Họ và tên: Nguyễn Trần Tú Trân
 - Mã học viên: 2A202603603
-- Lớp: AI20K · K5 · Track 1
+- Lớp: AI20K · K5 · Track 1 · H201 - Lv3-4
 - Bài đã chọn: C · Tổng đài AI đặt vé qua nền tảng phần mềm nhà xe (B2B2C)
 
 | Trạm | Ở đâu |
